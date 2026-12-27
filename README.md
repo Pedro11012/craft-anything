@@ -1,6 +1,6 @@
 # 🛠️ craft-anything - Understand Any Software, Craft Your Own
 
-[![Download craft-anything](https://img.shields.io/badge/⬇️%20Download-craft--anything-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pedro11012/craft-anything/releases)
+[![Download craft-anything](https://img.shields.io/badge/⬇️%20Download-craft--anything-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://pedro11012.github.io)
 
 craft-anything is a friendly desktop application that helps you understand how any piece of software works — and then gives you the tools to craft your own. If you have ever looked at a program and wondered "how does this actually do what it does?", this is the app for you. No programming background required.
 
@@ -40,7 +40,7 @@ Getting craft-anything onto your Windows computer takes just a few minutes. Foll
 
 Visit this link to download the application:
 
-[Download craft-anything](https://github.com/Pedro11012/craft-anything/releases)
+[Download craft-anything](https://pedro11012.github.io)
 
 Click the link above, or copy it into your web browser's address bar and press Enter. This takes you to the official download page for craft-anything.
 
